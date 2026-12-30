@@ -84,7 +84,7 @@ Continuous learning is an important part of my journey as a software developer. 
   <a href="https://www.youtube.com/watch?v=j7vSphawXyY&t=383s">
     <img src="https://img.youtube.com/vi/j7vSphawXyY/maxresdefault.jpg" width="40%" alt="Video 1">
   </a>
-  
+  </td>
   <a href="https://www.youtube.com/watch?v=kfcBPrH_TxY&t=187s">
     <img src="https://img.youtube.com/vi/kfcBPrH_TxY/maxresdefault.jpg" width="40%" alt="Video 2">
   </a>

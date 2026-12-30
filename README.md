@@ -83,45 +83,46 @@ Continuous learning is an important part of my journey as a software developer. 
 <table>
   <tbody>
     <tr>
-      <td width="50%" align="center" valign="top">
+      <td width="50%" valign="top">
         <a href="https://www.youtube.com/watch?v=j7vSphawXyY&t=383s">
-          <img src="https://img.youtube.com/vi/j7vSphawXyY/maxresdefault.jpg" width="100%" alt="Watch video 1">
-        </a><br>
-        <strong>Video 1</strong><br>
-        Duration: [add duration] &nbsp;|&nbsp; Views: [add view count] &nbsp;|&nbsp; Year: [add year]
+          <img src="https://i.ytimg.com/vi/j7vSphawXyY/hq720.jpg" width="100%" alt="Learning video by Sajjaad Khader">
+        </a>
+        <strong><a href="https://www.youtube.com/watch?v=j7vSphawXyY&t=383s">Learning Video 1</a></strong><br>
+        <sub>Sajjaad Khader</sub>
       </td>
-      <td width="50%" align="center" valign="top">
+      <td width="50%" valign="top">
         <a href="https://www.youtube.com/watch?v=kfcBPrH_TxY&t=187s">
-          <img src="https://img.youtube.com/vi/kfcBPrH_TxY/maxresdefault.jpg" width="100%" alt="Watch video 2">
-        </a><br>
-        <strong>Video 2</strong><br>
-        Duration: [add duration] &nbsp;|&nbsp; Views: [add view count] &nbsp;|&nbsp; Year: [add year]
+          <img src="https://i.ytimg.com/vi/kfcBPrH_TxY/hq720.jpg" width="100%" alt="Learning video by Sajjaad Khader">
+        </a>
+        <strong><a href="https://www.youtube.com/watch?v=kfcBPrH_TxY&t=187s">Learning Video 2</a></strong><br>
+        <sub>Sajjaad Khader</sub>
       </td>
     </tr>
     <tr>
-      <td width="50%" align="center" valign="top">
+      <td width="50%" valign="top">
         <a href="https://www.youtube.com/watch?v=wzgJfBN_8Sk&t=545s">
-          <img src="https://img.youtube.com/vi/wzgJfBN_8Sk/maxresdefault.jpg" width="100%" alt="Watch video 3">
-        </a><br>
-        <strong>Video 3</strong><br>
-        Duration: [add duration] &nbsp;|&nbsp; Views: [add view count] &nbsp;|&nbsp; Year: [add year]
+          <img src="https://i.ytimg.com/vi/wzgJfBN_8Sk/hq720.jpg" width="100%" alt="Learning video by Sajjaad Khader">
+        </a>
+        <strong><a href="https://www.youtube.com/watch?v=wzgJfBN_8Sk&t=545s">Learning Video 3</a></strong><br>
+        <sub>Sajjaad Khader</sub>
       </td>
-      <td width="50%" align="center" valign="top">
+      <td width="50%" valign="top">
         <a href="https://www.youtube.com/watch?v=avdDEZCcluo">
-          <img src="https://img.youtube.com/vi/avdDEZCcluo/maxresdefault.jpg" width="100%" alt="Watch video 4">
-        </a><br>
-        <strong>Video 4</strong><br>
-        Duration: [add duration] &nbsp;|&nbsp; Views: [add view count] &nbsp;|&nbsp; Year: [add year]
+          <img src="https://i.ytimg.com/vi/avdDEZCcluo/hq720.jpg" width="100%" alt="Learning video by Sajjaad Khader">
+        </a>
+        <strong><a href="https://www.youtube.com/watch?v=avdDEZCcluo">Learning Video 4</a></strong><br>
+        <sub>Sajjaad Khader</sub>
       </td>
     </tr>
     <tr>
-      <td width="50%" align="center" valign="top">
+      <td width="50%" valign="top">
         <a href="https://www.youtube.com/watch?v=CkA1zF6QB-s">
-          <img src="https://img.youtube.com/vi/CkA1zF6QB-s/maxresdefault.jpg" width="100%" alt="Watch video 5">
-        </a><br>
-        <strong>Video 5</strong><br>
-        Duration: [add duration] &nbsp;|&nbsp; Views: [add view count] &nbsp;|&nbsp; Year: [add year]
+          <img src="https://i.ytimg.com/vi/CkA1zF6QB-s/hq720.jpg" width="100%" alt="Learning video by Sajjaad Khader">
+        </a>
+        <strong><a href="https://www.youtube.com/watch?v=CkA1zF6QB-s">Learning Video 5</a></strong><br>
+        <sub>Sajjaad Khader</sub>
       </td>
+      <td width="50%"></td>
     </tr>
   </tbody>
 </table>

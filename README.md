@@ -76,4 +76,20 @@ I'm always open to meaningful conversations, learning opportunities, and collabo
 
 ---
 
+## 🎓 Learning Resources
+
+Continuous learning is an important part of my journey as a software developer. Below are some educational videos by **Sajjaad Khader** that I find valuable for learning, improving my technical skills, and developing a better understanding of software engineering.
+
+| # | Learning Resource | Watch |
+|---|---|---|
+| 1 | Video 1 | [Watch Video](https://www.youtube.com/watch?v=j7vSphawXyY&t=383s) |
+| 2 | Video 2 | [Watch Video](https://www.youtube.com/watch?v=kfcBPrH_TxY&t=187s) |
+| 3 | Video 3 | [Watch Video](https://www.youtube.com/watch?v=wzgJfBN_8Sk&t=545s) |
+| 4 | Video 4 | [Watch Video](https://www.youtube.com/watch?v=avdDEZCcluo) |
+| 5 | Video 5 | [Watch Video](https://www.youtube.com/watch?v=CkA1zF6QB-s) |
+
+**Credit:** [Sajjaad Khader on YouTube](https://www.youtube.com/@SajjaadKhader)
+
+
+
 *"Building solutions, solving problems, and turning ideas into reality through technology."*

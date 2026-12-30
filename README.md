@@ -79,7 +79,7 @@ I'm always open to meaningful conversations, learning opportunities, and collabo
 ## 🎓 Learning Resources
 
 Continuous learning is an important part of my journey as a software developer. Below are some educational videos by **Sajjaad Khader** that I find valuable for learning, improving my technical skills, and developing a better understanding of software engineering.
-[![Bonus Video](https://ytcards.demolab.com/?id=j7vSphawXyY&title=Bonus+Video&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5)](https://www.youtube.com/watch?v=j7vSphawXyY&t=383s)
+[![Bonus Video](https://ytcards.demolab.com/?id=j7vSphawXyY&title=Bonus+Video&lang=en&timestamp=1452342&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5&duration=436 "Bonus Video")](https://www.youtube.com/watch?v=j7vSphawXyY&t=383s)
 <table>
   <tbody>
     <tr>

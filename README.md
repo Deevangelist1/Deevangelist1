@@ -86,17 +86,18 @@ Continuous learning is an important part of my journey as a software developer. 
 
 <!-- BEGIN YOUTUBE-CARDS -->
 
-[![5 things I wish I knew before studying Computer Science](https://ytcards.demolab.com/?id=WjJ21p3tvcg&title=5+things+I+wish+I+knew+before+studying+Computer+Science&lang=en&timestamp=1636628400&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=436 "5 things I wish I knew before studying Computer Science")](https://youtu.be/WjJ21p3tvcg)
-
-[![Tips and advice for Computer Science students](https://ytcards.demolab.com/?id=UTTfbdT0oNc&title=Tips+and+advice+for+Computer+Science+students&lang=en&timestamp=1638183600&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=380 "Tips and advice for Computer Science students")](https://youtu.be/UTTfbdT0oNc)
-
-[![My Computer Science degree in 13 minutes](https://ytcards.demolab.com/?id=Dd_4zfmY-aA&title=My+Computer+Science+degree+in+13+minutes&lang=en&timestamp=1693396800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=786 "My Computer Science degree in 13 minutes")](https://youtu.be/Dd_4zfmY-aA)
-
-[![How I would learn to code (if I could start over)](https://ytcards.demolab.com/?id=kS03mPZp0ts&title=How+I+would+learn+to+code+(if+I+could+start+over)&lang=en&timestamp=1698663600&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=995 "How I would learn to code (if I could start over)")](https://youtu.be/kS03mPZp0ts)
-
-[![How to prep for CS? Do I need Maths?](https://ytcards.demolab.com/?id=YBMf2o2MVDg&title=How+to+prep+for+CS%3F+Do+I+need+Maths%3F&lang=en&timestamp=1690632000&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=860 "How to prep for CS? Do I need Maths?")](https://youtu.be/YBMf2o2MVDg)
-
-[![How I organise my life with Notion](https://ytcards.demolab.com/?id=orJ0Ldv9Q7g&title=How+I+organise+my+life+with+Notion&lang=en&timestamp=1616324400&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1253 "How I organise my life with Notion")](https://youtu.be/orJ0Ldv9Q7g)
+<table>
+  <tr>
+    <td><a href="https://youtu.be/WjJ21p3tvcg"><img src="https://ytcards.demolab.com/?id=WjJ21p3tvcg&title=5+things+I+wish+I+knew+before+studying+Computer+Science&lang=en&timestamp=1636628400&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=436" alt="5 things I wish I knew before studying Computer Science" /></a></td>
+    <td><a href="https://youtu.be/UTTfbdT0oNc"><img src="https://ytcards.demolab.com/?id=UTTfbdT0oNc&title=Tips+and+advice+for+Computer+Science+students&lang=en&timestamp=1638183600&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=380" alt="Tips and advice for Computer Science students" /></a></td>
+    <td><a href="https://youtu.be/Dd_4zfmY-aA"><img src="https://ytcards.demolab.com/?id=Dd_4zfmY-aA&title=My+Computer+Science+degree+in+13+minutes&lang=en&timestamp=1693396800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=786" alt="My Computer Science degree in 13 minutes" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://youtu.be/kS03mPZp0ts"><img src="https://ytcards.demolab.com/?id=kS03mPZp0ts&title=How+I+would+learn+to+code+(if+I+could+start+over)&lang=en&timestamp=1698663600&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=995" alt="How I would learn to code (if I could start over)" /></a></td>
+    <td><a href="https://youtu.be/YBMf2o2MVDg"><img src="https://ytcards.demolab.com/?id=YBMf2o2MVDg&title=How+to+prep+for+CS%3F+Do+I+need+Maths%3F&lang=en&timestamp=1690632000&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=860" alt="How to prep for CS? Do I need Maths?" /></a></td>
+    <td><a href="https://youtu.be/orJ0Ldv9Q7g"><img src="https://ytcards.demolab.com/?id=orJ0Ldv9Q7g&title=How+I+organise+my+life+with+Notion&lang=en&timestamp=1616324400&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1253" alt="How I organise my life with Notion" /></a></td>
+  </tr>
+</table>
 
 <!-- END YOUTUBE-CARDS -->
 

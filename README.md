@@ -98,7 +98,42 @@ Continuous learning is an important part of my journey as a software developer. 
     <td><a href="https://youtu.be/orJ0Ldv9Q7g"><img src="https://ytcards.demolab.com/?&title=How+I+organise+my+life+with+Notion&lang=en&timestamp=1616324400&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1253" alt="How I organise my life with Notion" /></a></td>
   </tr>
 </table>
-
+<table>
+  <tr>
+    <td>
+      <a href="https://www.youtube.com/watch?v=j7vSphawXyY&t=383s">
+        <img src="https://ytcards.demolab.com/?id=j7vSphawXyY&title=Learning+Resource+01&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5" alt="Learning Resource 01" />
+      </a>
+    </td>
+    <td>
+      <a href="https://www.youtube.com/watch?v=kfcBPrH_TxY&t=187s">
+        <img src="https://ytcards.demolab.com/?id=kfcBPrH_TxY&title=Learning+Resource+02&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5" alt="Learning Resource 02" />
+      </a>
+    </td>
+    <td>
+      <a href="https://www.youtube.com/watch?v=wzgJfBN_8Sk&t=545s">
+        <img src="https://ytcards.demolab.com/?id=wzgJfBN_8Sk&title=Learning+Resource+03&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5" alt="Learning Resource 03" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://www.youtube.com/watch?v=avdDEZCcluo">
+        <img src="https://ytcards.demolab.com/?id=avdDEZCcluo&title=Learning+Resource+04&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5" alt="Learning Resource 04" />
+      </a>
+    </td>
+    <td>
+      <a href="https://www.youtube.com/watch?v=CkA1zF6QB-s">
+        <img src="https://ytcards.demolab.com/?id=CkA1zF6QB-s&title=Learning+Resource+05&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5" alt="Learning Resource 05" />
+      </a>
+    </td>
+    <td>
+      <a href="https://www.youtube.com/watch?v=j7vSphawXyY&t=383s">
+        <img src="https://ytcards.demolab.com/?id=j7vSphawXyY&title=Bonus+Learning+Resource&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5" alt="Bonus Learning Resource" />
+      </a>
+    </td>
+  </tr>
+</table>
 <!-- END YOUTUBE-CARDS -->
 
 <p align="center">

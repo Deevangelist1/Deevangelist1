@@ -79,28 +79,52 @@ I'm always open to meaningful conversations, learning opportunities, and collabo
 ## 🎓 Learning Resources
 
 Continuous learning is an important part of my journey as a software developer. Below are some educational videos by **Sajjaad Khader** that I find valuable for learning, improving my technical skills, and developing a better understanding of software engineering.
-<td width="100%" valign="top">
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=j7vSphawXyY&t=383s">
-    <img src="https://img.youtube.com/vi/j7vSphawXyY/maxresdefault.jpg" width="40%" alt="Video 1">
-  </a>
-  </td>
-  <a href="https://www.youtube.com/watch?v=kfcBPrH_TxY&t=187s">
-    <img src="https://img.youtube.com/vi/kfcBPrH_TxY/maxresdefault.jpg" width="40%" alt="Video 2">
-  </a>
-  <a href="https://www.youtube.com/watch?v=wzgJfBN_8Sk&t=545s">
-    <img src="https://img.youtube.com/vi/wzgJfBN_8Sk/maxresdefault.jpg" width="40%" alt="Video 3">
-  </a>
-  <a href="https://www.youtube.com/watch?v=avdDEZCcluo">
-    <img src="https://img.youtube.com/vi/avdDEZCcluo/maxresdefault.jpg" width="40%" alt="Video 4">
-  </a>
-  <a href="https://www.youtube.com/watch?v=CkA1zF6QB-s">
-    <img src="https://img.youtube.com/vi/CkA1zF6QB-s/maxresdefault.jpg" width="40%" alt="Video 5">
-  </a>
-   <a href="https://www.youtube.com/watch?v=CkA1zF6QB-s">
-    <img src="https://img.youtube.com/vi/CkA1zF6QB-s/maxresdefault.jpg" width="40%" alt="Video 6">
-  </a>
-</p>
+
+<table>
+  <tbody>
+    <tr>
+      <td width="50%" align="center" valign="top">
+        <a href="https://www.youtube.com/watch?v=j7vSphawXyY&t=383s">
+          <img src="https://img.youtube.com/vi/j7vSphawXyY/maxresdefault.jpg" width="100%" alt="Watch video 1">
+        </a><br>
+        <strong>Video 1</strong><br>
+        Duration: [add duration] &nbsp;|&nbsp; Views: [add view count] &nbsp;|&nbsp; Year: [add year]
+      </td>
+      <td width="50%" align="center" valign="top">
+        <a href="https://www.youtube.com/watch?v=kfcBPrH_TxY&t=187s">
+          <img src="https://img.youtube.com/vi/kfcBPrH_TxY/maxresdefault.jpg" width="100%" alt="Watch video 2">
+        </a><br>
+        <strong>Video 2</strong><br>
+        Duration: [add duration] &nbsp;|&nbsp; Views: [add view count] &nbsp;|&nbsp; Year: [add year]
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center" valign="top">
+        <a href="https://www.youtube.com/watch?v=wzgJfBN_8Sk&t=545s">
+          <img src="https://img.youtube.com/vi/wzgJfBN_8Sk/maxresdefault.jpg" width="100%" alt="Watch video 3">
+        </a><br>
+        <strong>Video 3</strong><br>
+        Duration: [add duration] &nbsp;|&nbsp; Views: [add view count] &nbsp;|&nbsp; Year: [add year]
+      </td>
+      <td width="50%" align="center" valign="top">
+        <a href="https://www.youtube.com/watch?v=avdDEZCcluo">
+          <img src="https://img.youtube.com/vi/avdDEZCcluo/maxresdefault.jpg" width="100%" alt="Watch video 4">
+        </a><br>
+        <strong>Video 4</strong><br>
+        Duration: [add duration] &nbsp;|&nbsp; Views: [add view count] &nbsp;|&nbsp; Year: [add year]
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center" valign="top">
+        <a href="https://www.youtube.com/watch?v=CkA1zF6QB-s">
+          <img src="https://img.youtube.com/vi/CkA1zF6QB-s/maxresdefault.jpg" width="100%" alt="Watch video 5">
+        </a><br>
+        <strong>Video 5</strong><br>
+        Duration: [add duration] &nbsp;|&nbsp; Views: [add view count] &nbsp;|&nbsp; Year: [add year]
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <p align="center">
   <em>Learning, building, and growing through continuous improvement.</em>

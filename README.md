@@ -79,24 +79,22 @@ I'm always open to meaningful conversations, learning opportunities, and collabo
 ## 🎓 Learning Resources
 
 Continuous learning is an important part of my journey as a software developer. Below are some educational videos by **Sajjaad Khader** that I find valuable for learning, improving my technical skills, and developing a better understanding of software engineering.
-
-## 🎓 Recommended Learning Resources
-
+<td width="50%" valign="top">
 <p align="center">
   <a href="https://www.youtube.com/watch?v=j7vSphawXyY&t=383s">
-    <img src="https://img.youtube.com/vi/j7vSphawXyY/maxresdefault.jpg" width="48%" alt="Video 1">
+    <img src="https://img.youtube.com/vi/j7vSphawXyY/maxresdefault.jpg" width="100%" alt="Video 1">
   </a>
   <a href="https://www.youtube.com/watch?v=kfcBPrH_TxY&t=187s">
-    <img src="https://img.youtube.com/vi/kfcBPrH_TxY/maxresdefault.jpg" width="48%" alt="Video 2">
+    <img src="https://img.youtube.com/vi/kfcBPrH_TxY/maxresdefault.jpg" width="100%" alt="Video 2">
   </a>
   <a href="https://www.youtube.com/watch?v=wzgJfBN_8Sk&t=545s">
-    <img src="https://img.youtube.com/vi/wzgJfBN_8Sk/maxresdefault.jpg" width="48%" alt="Video 3">
+    <img src="https://img.youtube.com/vi/wzgJfBN_8Sk/maxresdefault.jpg" width="100%" alt="Video 3">
   </a>
   <a href="https://www.youtube.com/watch?v=avdDEZCcluo">
-    <img src="https://img.youtube.com/vi/avdDEZCcluo/maxresdefault.jpg" width="48%" alt="Video 4">
+    <img src="https://img.youtube.com/vi/avdDEZCcluo/maxresdefault.jpg" width="100%" alt="Video 4">
   </a>
   <a href="https://www.youtube.com/watch?v=CkA1zF6QB-s">
-    <img src="https://img.youtube.com/vi/CkA1zF6QB-s/maxresdefault.jpg" width="48%" alt="Video 5">
+    <img src="https://img.youtube.com/vi/CkA1zF6QB-s/maxresdefault.jpg" width="100%" alt="Video 5">
   </a>
 </p>
 

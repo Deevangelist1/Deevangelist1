@@ -89,16 +89,16 @@ Continuous learning is an important part of my journey as a software developer. 
     <img src="https://img.youtube.com/vi/kfcBPrH_TxY/maxresdefault.jpg" width="40%" alt="Video 2">
   </a>
   <a href="https://www.youtube.com/watch?v=wzgJfBN_8Sk&t=545s">
-    <img src="https://img.youtube.com/vi/wzgJfBN_8Sk/maxresdefault.jpg" width="50%" alt="Video 3">
+    <img src="https://img.youtube.com/vi/wzgJfBN_8Sk/maxresdefault.jpg" width="40%" alt="Video 3">
   </a>
   <a href="https://www.youtube.com/watch?v=avdDEZCcluo">
-    <img src="https://img.youtube.com/vi/avdDEZCcluo/maxresdefault.jpg" width="50%" alt="Video 4">
+    <img src="https://img.youtube.com/vi/avdDEZCcluo/maxresdefault.jpg" width="40%" alt="Video 4">
   </a>
   <a href="https://www.youtube.com/watch?v=CkA1zF6QB-s">
-    <img src="https://img.youtube.com/vi/CkA1zF6QB-s/maxresdefault.jpg" width="50%" alt="Video 5">
+    <img src="https://img.youtube.com/vi/CkA1zF6QB-s/maxresdefault.jpg" width="40%" alt="Video 5">
   </a>
    <a href="https://www.youtube.com/watch?v=CkA1zF6QB-s">
-    <img src="https://img.youtube.com/vi/CkA1zF6QB-s/maxresdefault.jpg" width="50%" alt="Video 6">
+    <img src="https://img.youtube.com/vi/CkA1zF6QB-s/maxresdefault.jpg" width="40%" alt="Video 6">
   </a>
 </p>
 

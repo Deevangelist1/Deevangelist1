@@ -79,25 +79,26 @@ I'm always open to meaningful conversations, learning opportunities, and collabo
 ## 🎓 Learning Resources
 
 Continuous learning is an important part of my journey as a software developer. Below are some educational videos by **Sajjaad Khader** that I find valuable for learning, improving my technical skills, and developing a better understanding of software engineering.
-<table>
-  <tbody>
-    <tr>
-      <td width="50%" valign="top">
+# 🎬 Featured YouTube Videos
 
-[![Bonus Video](https://ytcards.demolab.com/?id=j7vSphawXyY&title=Bonus+Video&lang=en&timestamp=1452342&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5&duration=436 "Bonus Video")](https://www.youtube.com/watch?v=j7vSphawXyY&t=383s)
+<!-- YouTube video cards from https://github.com/DenverCoder1/github-readme-youtube-cards -->
+<!-- https://ytcards.demolab.com/?id=<video ID>&title=<video title>&lang=en&timestamp=<video publish date in Unix time format>&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=<video duration in seconds> "<video title>" -->
 
-[![Bonus Video](https://ytcards.demolab.com/?id=j7vSphawXyY&title=Bonus+Video&lang=en&timestamp=1452342&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5&duration=436 "Bonus Video")](https://www.youtube.com/watch?v=j7vSphawXyY&t=383s)
+<!-- BEGIN YOUTUBE-CARDS -->
 
-  [![Bonus Video](https://ytcards.demolab.com/?id=j7vSphawXyY&title=Bonus+Video&lang=en&timestamp=1452342&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5&duration=436 "Bonus Video")](https://www.youtube.com/watch?v=j7vSphawXyY&t=383s)
-  
-  [![Bonus Video](https://ytcards.demolab.com/?id=j7vSphawXyY&title=Bonus+Video&lang=en&timestamp=1452342&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5&duration=436 "Bonus Video")](https://www.youtube.com/watch?v=j7vSphawXyY&t=383s)
-  
-  [![Bonus Video](https://ytcards.demolab.com/?id=j7vSphawXyY&title=Bonus+Video&lang=en&timestamp=1452342&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5&duration=436 "Bonus Video")](https://www.youtube.com/watch?v=j7vSphawXyY&t=383s)
-  
-   [![Bonus Video](https://ytcards.demolab.com/?id=j7vSphawXyY&title=Bonus+Video&lang=en&timestamp=1452342&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5&duration=436 "Bonus Video")](https://www.youtube.com/watch?v=j7vSphawXyY&t=383s)
+[![5 things I wish I knew before studying Computer Science](https://ytcards.demolab.com/?id=WjJ21p3tvcg&title=5+things+I+wish+I+knew+before+studying+Computer+Science&lang=en&timestamp=1636628400&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=436 "5 things I wish I knew before studying Computer Science")](https://youtu.be/WjJ21p3tvcg)
 
-  </tbody>
-</table>
+[![Tips and advice for Computer Science students](https://ytcards.demolab.com/?id=UTTfbdT0oNc&title=Tips+and+advice+for+Computer+Science+students&lang=en&timestamp=1638183600&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=380 "Tips and advice for Computer Science students")](https://youtu.be/UTTfbdT0oNc)
+
+[![My Computer Science degree in 13 minutes](https://ytcards.demolab.com/?id=Dd_4zfmY-aA&title=My+Computer+Science+degree+in+13+minutes&lang=en&timestamp=1693396800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=786 "My Computer Science degree in 13 minutes")](https://youtu.be/Dd_4zfmY-aA)
+
+[![How I would learn to code (if I could start over)](https://ytcards.demolab.com/?id=kS03mPZp0ts&title=How+I+would+learn+to+code+(if+I+could+start+over)&lang=en&timestamp=1698663600&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=995 "How I would learn to code (if I could start over)")](https://youtu.be/kS03mPZp0ts)
+
+[![How to prep for CS? Do I need Maths?](https://ytcards.demolab.com/?id=YBMf2o2MVDg&title=How+to+prep+for+CS%3F+Do+I+need+Maths%3F&lang=en&timestamp=1690632000&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=860 "How to prep for CS? Do I need Maths?")](https://youtu.be/YBMf2o2MVDg)
+
+[![How I organise my life with Notion](https://ytcards.demolab.com/?id=orJ0Ldv9Q7g&title=How+I+organise+my+life+with+Notion&lang=en&timestamp=1616324400&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1253 "How I organise my life with Notion")](https://youtu.be/orJ0Ldv9Q7g)
+
+<!-- END YOUTUBE-CARDS -->
 
 <p align="center">
   <em>Learning, building, and growing through continuous improvement.</em>

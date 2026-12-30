@@ -85,19 +85,6 @@ Continuous learning is an important part of my journey as a software developer. 
 <!-- https://ytcards.demolab.com/?id=<video ID>&title=<video title>&lang=en&timestamp=<video publish date in Unix time format>&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=<video duration in seconds> "<video title>" -->
 
 <!-- BEGIN YOUTUBE-CARDS -->
-
-<table>
-  <tr>
-      <td><a href="https://youtu.be/Dd_4zfmY-aA"><img src="https://ytcards.demolab.com/?id=Dd_4zfmY-aA&title=My+Computer+Science+degree+in+13+minutes&lang=en&timestamp=1693396800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=786" alt="My Computer Science degree in 13 minutes" /></a></td>
-     <td><a href="https://youtu.be/Dd_4zfmY-aA"><img src="https://ytcards.demolab.com/?id=Dd_4zfmY-aA&title=My+Computer+Science+degree+in+13+minutes&lang=en&timestamp=1693396800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=786" alt="My Computer Science degree in 13 minutes" /></a></td>
-    <td><a href="https://youtu.be/Dd_4zfmY-aA"><img src="https://ytcards.demolab.com/?id=Dd_4zfmY-aA&title=My+Computer+Science+degree+in+13+minutes&lang=en&timestamp=1693396800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=786" alt="My Computer Science degree in 13 minutes" /></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://youtu.be/kS03mPZp0ts"><img src="https://ytcards.demolab.com/?id=kS03mPZp0ts&title=How+I+would+learn+to+code+(if+I+could+start+over)&lang=en&timestamp=1698663600&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=995" alt="How I would learn to code (if I could start over)" /></a></td>
-    <td><a href="https://youtu.be/YBMf2o2MVDg"><img src="https://ytcards.demolab.com/?id=YBMf2o2MVDg&title=How+to+prep+for+CS%3F+Do+I+need+Maths%3F&lang=en&timestamp=1690632000&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=860" alt="How to prep for CS? Do I need Maths?" /></a></td>
-    <td><a href="https://youtu.be/orJ0Ldv9Q7g"><img src="https://ytcards.demolab.com/?&title=How+I+organise+my+life+with+Notion&lang=en&timestamp=1616324400&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1253" alt="How I organise my life with Notion" /></a></td>
-  </tr>
-</table>
 <table>
   <tr>
     <td>

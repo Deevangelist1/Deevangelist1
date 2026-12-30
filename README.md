@@ -88,8 +88,8 @@ Continuous learning is an important part of my journey as a software developer. 
 
 <table>
   <tr>
-    <td><a href="https://www.youtube.com/watch?v=j7vSphawXyY&t=383s"><img src="https://ytcards.demolab.com/?id=WjJ21p3tvcg&title=5+things+I+wish+I+knew+before+studying+Computer+Science&lang=en&timestamp=1636628400&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=436" alt="5 things I wish I knew before studying Computer Science" /></a></td>
-    <td><a href="https://youtu.be/UTTfbdT0oNc"><img src="https://ytcards.demolab.com/?id=UTTfbdT0oNc&title=Tips+and+advice+for+Computer+Science+students&lang=en&timestamp=1638183600&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=380" alt="Tips and advice for Computer Science students" /></a></td>
+      <td><a href="https://youtu.be/Dd_4zfmY-aA"><img src="https://ytcards.demolab.com/?id=Dd_4zfmY-aA&title=My+Computer+Science+degree+in+13+minutes&lang=en&timestamp=1693396800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=786" alt="My Computer Science degree in 13 minutes" /></a></td>
+     <td><a href="https://youtu.be/Dd_4zfmY-aA"><img src="https://ytcards.demolab.com/?id=Dd_4zfmY-aA&title=My+Computer+Science+degree+in+13+minutes&lang=en&timestamp=1693396800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=786" alt="My Computer Science degree in 13 minutes" /></a></td>
     <td><a href="https://youtu.be/Dd_4zfmY-aA"><img src="https://ytcards.demolab.com/?id=Dd_4zfmY-aA&title=My+Computer+Science+degree+in+13+minutes&lang=en&timestamp=1693396800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=786" alt="My Computer Science degree in 13 minutes" /></a></td>
   </tr>
   <tr>

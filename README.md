@@ -71,8 +71,8 @@ A web application designed to provide users with weather information through a s
 I'm always open to meaningful conversations, learning opportunities, and collaborations.
 
 - **GitHub:** [@Deevangelist1](https://github.com/Deevangelist1)
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** [Add your professional email]
+- **LinkedIn:** [Joshua Oreofe](https://www.linkedin.com/in/joshua-oreofe-a91429428/)
+- **Email:** [Joshua Oreofe](joshuaoreofe48@gmail.com)
 
 ---
 

@@ -83,49 +83,11 @@ Continuous learning is an important part of my journey as a software developer. 
   <tbody>
     <tr>
       <td width="50%" valign="top">
-<!-- start here -->
+
 [![Bonus Video](https://ytcards.demolab.com/?id=j7vSphawXyY&title=Bonus+Video&lang=en&timestamp=1452342&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5&duration=436 "Bonus Video")](https://www.youtube.com/watch?v=j7vSphawXyY&t=383s)
 
-        <a href="https://www.youtube.com/watch?v=j7vSphawXyY&t=383s">
-          <img src="https://i.ytimg.com/vi/j7vSphawXyY/hq720.jpg" width="100%" alt="Learning video by Sajjaad Khader">
-        </a>
-        <strong><a href="https://www.youtube.com/watch?v=j7vSphawXyY&t=383s">Learning Video 1</a></strong><br>
-        <sub>Sajjaad Khader</sub>
-      </td>
-      <td width="50%" valign="top">
-        <a href="https://www.youtube.com/watch?v=kfcBPrH_TxY&t=187s">
-          <img src="https://i.ytimg.com/vi/kfcBPrH_TxY/hq720.jpg" width="100%" alt="Learning video by Sajjaad Khader">
-        </a>
-        <strong><a href="https://www.youtube.com/watch?v=kfcBPrH_TxY&t=187s">Learning Video 2</a></strong><br>
-        <sub>Sajjaad Khader</sub>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <a href="https://www.youtube.com/watch?v=wzgJfBN_8Sk&t=545s">
-          <img src="https://i.ytimg.com/vi/wzgJfBN_8Sk/hq720.jpg" width="100%" alt="Learning video by Sajjaad Khader">
-        </a>
-        <strong><a href="https://www.youtube.com/watch?v=wzgJfBN_8Sk&t=545s">Learning Video 3</a></strong><br>
-        <sub>Sajjaad Khader</sub>
-      </td>
-      <td width="50%" valign="top">
-        <a href="https://www.youtube.com/watch?v=avdDEZCcluo">
-          <img src="https://i.ytimg.com/vi/avdDEZCcluo/hq720.jpg" width="100%" alt="Learning video by Sajjaad Khader">
-        </a>
-        <strong><a href="https://www.youtube.com/watch?v=avdDEZCcluo">Learning Video 4</a></strong><br>
-        <sub>Sajjaad Khader</sub>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <a href="https://www.youtube.com/watch?v=CkA1zF6QB-s">
-          <img src="https://i.ytimg.com/vi/CkA1zF6QB-s/hq720.jpg" width="100%" alt="Learning video by Sajjaad Khader">
-        </a>
-        <strong><a href="https://www.youtube.com/watch?v=CkA1zF6QB-s">Learning Video 5</a></strong><br>
-        <sub>Sajjaad Khader</sub>
-      </td>
-      <td width="50%"></td>
-    </tr>
+  
+
   </tbody>
 </table>
 

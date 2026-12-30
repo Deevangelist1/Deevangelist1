@@ -89,7 +89,7 @@ Continuous learning is an important part of my journey as a software developer. 
   <tr>
     <td>
       <a href="https://www.youtube.com/watch?v=j7vSphawXyY&t=383s">
-        <img src="https://ytcards.demolab.com/?id=j7vSphawXyY&title=Learning+Resource+01&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5" alt="Learning Resource 01" />
+        <img src="https://ytcards.demolab.com/?id=j7vSphawXyY&title=Developer+Growth+&+Career+ Insights&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5" alt="Developer Growth & Career Insights" />
       </a>
     </td>
     <td>
